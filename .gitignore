@@ -1,0 +1,30 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências (Muito pesado, não enviar)
+node_modules/
+
+# Build (Resultado da compilação)
+dist/
+dist-ssr/
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
+
+# ARQUIVOS DE SEGURANÇA (NUNCA ENVIAR)
+.env
+.env.*
+!.env.example
